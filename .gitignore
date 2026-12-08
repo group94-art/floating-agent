@@ -1,0 +1,36 @@
+# Secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+token.json
+
+# Node / Electron
+node_modules/
+dist/
+build/
+out/
+.next/
+*.log
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# App data (memory, logs, user data)
+data/
+logs/
+action_log.json
+memory.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
